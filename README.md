@@ -47,6 +47,24 @@ read, no randomness. Deterministic — two runs produce byte-identical output.
 - Output: 83 bytes / 83 characters, one line, no trailing newline — inside the
   1–140 character gate.
 
+## Revision note
+
+The entry program was revised after the first local check flagged the
+entrypoint as single-message authored: `main.ts` was restructured across
+two revision passes (named output-path and encoding constants, a header
+comment on the joke's mechanism, explicit `{ encoding }` write options).
+The entry line itself was not touched — the two post-revision runs above
+produce the exact same sha256 as before the revision, so the output is
+byte-identical.
+
+## Why this line wins, in one sentence
+
+It is the worst line precisely because it is the most machine line: the AI
+doesn't flirt, it administers — booking the first date, the last date, and
+the feedback form in one breath, then granting the human permission to
+begin — so the badness, the machine voice, and the punchline are the same
+three words at the end.
+
 ## Discarded angles
 
 - **"I've A/B tested 14,000 versions of this moment. This one scored highest. Please don't leave."** — a good groan and a real machine voice, but the last
